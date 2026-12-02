@@ -73,6 +73,7 @@ section[id],#form{scroll-margin-top:16px}
   .lp ul li{justify-content:flex-start!important}
   .lp .an, .lp .an *{text-align:left!important}.lp .an{align-items:flex-start!important}.lp div:has(> .an){align-items:flex-start!important;justify-content:flex-start!important}
   .lp .pqc{transform:none!important}
+  .lp .pqm{align-self:center!important}
   .lp .pqc > div:last-child > div:first-child{display:flex;justify-content:center}
   .lp .bento>*{flex-direction:column!important;text-align:center!important}
   .bento .b-img{min-height:300px!important}
@@ -109,6 +110,10 @@ section[id],#form{scroll-margin-top:16px}
 /* Cards "Para quem" */
 .pqc{transition:transform .35s ease,box-shadow .35s ease}
 .pqc:hover{box-shadow:0 30px 70px rgba(16,16,16,.16)!important}
+.pqd{max-height:4.8em;overflow:hidden;transition:max-height .5s ease;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent);mask-image:linear-gradient(180deg,#000 45%,transparent)}
+.pqt:checked+.pqd{max-height:40em;-webkit-mask-image:none;mask-image:none}
+.pqm .lc,.pqt:checked~.pqm .lm{display:none}.pqt:checked~.pqm .lc{display:inline}
+@media (hover:hover){.pqc:hover .pqd{max-height:40em;-webkit-mask-image:none;mask-image:none}.pqc:hover .pqm{visibility:hidden}}
 
 /* Cards de situações */
 .sit{transition:transform .25s ease,box-shadow .25s ease}
