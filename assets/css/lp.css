@@ -74,6 +74,8 @@ section[id],#form{scroll-margin-top:16px}
   .lp .an, .lp .an *{text-align:left!important}.lp .an{align-items:flex-start!important}.lp div:has(> .an){align-items:flex-start!important;justify-content:flex-start!important}
   .lp .pqc{transform:none!important}
   .lp .pqm{align-self:center!important}
+  .lp .exp-media{position:static!important}
+  .lp .exp-media > div:last-child{padding-right:0!important;align-items:stretch!important}.lp .exp-media strong{font-size:22px!important;white-space:nowrap}.lp .exp-media > div:last-child > div{padding:14px 8px!important}
   .lp .pqc > div:last-child > div:first-child{display:flex;justify-content:center}
   .lp .bento>*{flex-direction:column!important;text-align:center!important}
   .bento .b-img{min-height:300px!important}
