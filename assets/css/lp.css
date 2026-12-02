@@ -71,6 +71,7 @@ section[id],#form{scroll-margin-top:16px}
   .lp ul{width:fit-content;max-width:100%;margin-left:auto!important;margin-right:auto!important;justify-items:start;align-items:flex-start!important;grid-template-columns:1fr!important}
   .lp ul li,.lp ul li *{text-align:left!important}
   .lp ul li{justify-content:flex-start!important}
+  .lp .an, .lp .an *{text-align:left!important}.lp .an{align-items:flex-start!important}.lp div:has(> .an){align-items:flex-start!important;justify-content:flex-start!important}
   .lp .pqc{transform:none!important}
   .lp .pqc > div:last-child > div:first-child{display:flex;justify-content:center}
   .lp .bento>*{flex-direction:column!important;text-align:center!important}
