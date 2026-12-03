@@ -84,7 +84,10 @@ a{color:#FFFFFF}
   if (window.LP && leadId && window.LP.read('lp_pixel_sent') !== leadId) {
     window.LP.store('lp_pixel_sent', leadId);
     window.LP.pixel('Lead');
-    // Event snippet for LEAD ADSBR conversion page
+  }
+  // Event snippet for LEAD ADSBR conversion page
+  // Dispara sempre que há um lead; o Google descarta repetidos pelo transaction_id.
+  if (leadId) {
     gtag('event', 'conversion', {
       'send_to': 'AW-18611399159/tkATCPq_xcQdEPfTzapF',
       'value': 1.0,
