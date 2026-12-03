@@ -8,7 +8,9 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'AW-18611399159');
 </script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18611399159"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Obrigado | Luis Vaz Advogados</title>
@@ -82,6 +84,13 @@ a{color:#FFFFFF}
   if (window.LP && leadId && window.LP.read('lp_pixel_sent') !== leadId) {
     window.LP.store('lp_pixel_sent', leadId);
     window.LP.pixel('Lead');
+    // Event snippet for LEAD ADSBR conversion page
+    gtag('event', 'conversion', {
+      'send_to': 'AW-18611399159/tkATCPq_xcQdEPfTzapF',
+      'value': 1.0,
+      'currency': 'BRL',
+      'transaction_id': String(leadId)
+    });
   }
 
   var secs = Math.max(1, parseInt(C.REDIRECT_SECONDS, 10) || 4), left = secs;
