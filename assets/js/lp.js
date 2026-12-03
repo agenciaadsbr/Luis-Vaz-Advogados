@@ -83,7 +83,7 @@
 
   function showError() {
     fails += 1;
-    var wa = 'https://wa.me/' + String(C.WHATSAPP_NUMBER || '').replace(/\D/g, '');
+    var wa = 'https://wa.me/' + String(C.WHATSAPP_NUMBER || '').replace(/\D/g, '') + (C.WHATSAPP_MESSAGE ? '?text=' + encodeURIComponent(String(C.WHATSAPP_MESSAGE).replace('{nome}', '').replace(/\s+/g, ' ').trim()) : '');
     msg.innerHTML = '';
     msg.appendChild(document.createTextNode('Não foi possível enviar agora. Verifique sua conexão e tente de novo.'));
     if (fails >= 2) {

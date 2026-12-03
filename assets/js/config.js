@@ -16,7 +16,7 @@ window.LP_CONFIG = {
   WHATSAPP_NUMBER: '5543991387447',
 
   // Mensagem enviada quando o lead abre o WhatsApp pela página /redirect
-  WHATSAPP_MESSAGE: 'Olá! Me chamo {nome} e acabei de preencher o formulário no site. Gostaria de solicitar a análise do meu caso bancário.',
+  WHATSAPP_MESSAGE: 'Vim do Google e quero falar com um advogado especialista.',
 
   // ID do Pixel do Meta (deixe vazio para desativar). Ex.: '123456789012345'
   META_PIXEL_ID: '',
